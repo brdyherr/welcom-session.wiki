@@ -4,7 +4,7 @@
 * git push -u origin master
 
 
-**…or create a new repository on the command line**
+# # `**…or create a new repository on the command line**`
 * echo "# friendly-parakeet" >> README.md
 * git init
 * git add README.md
