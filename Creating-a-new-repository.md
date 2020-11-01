@@ -1,5 +1,5 @@
 ## **…or push an existing repository from the command line**
-* git remote add origin git@github.com:brdyherr/friendly-parakeet.git
+* git remote add origin "github URL"
 * git branch -M master
 * git push -u origin master
 
@@ -10,5 +10,5 @@
 * git add README.md
 * git commit -m "first commit"
 * git branch -M master
-* git remote add origin git@github.com:brdyherr/friendly-parakeet.git
+* git remote add origin "github URL"
 * git push -u origin master
